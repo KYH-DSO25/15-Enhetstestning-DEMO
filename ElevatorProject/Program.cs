@@ -32,6 +32,6 @@ Console.WriteLine("This Employee can go to Vip section? : {0}", myElevator.GoToV
 // Keep the console window open in debug mode.
 if (Debugger.IsAttached)
 {
-    Console.WriteLine("\n\nPress any key to exit.");
+    Console.Write("\n\nPress any key to exit.");
     Console.ReadKey();
 }

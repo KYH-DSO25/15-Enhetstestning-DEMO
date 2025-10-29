@@ -1,5 +1,12 @@
 ﻿namespace ElevatorProject;
 
+/// <summary>
+/// Represents an elevator with functionality to manage user entry and exit,  
+/// check weight limits, and control access to a VIP section.
+/// </summary>
+/// <remarks>The elevator tracks the current weight of users inside and ensures it does not 
+/// exceed  the maximum allowed weight. It also provides functionality to check if a user can  
+/// access a VIP section based on their executive status.</remarks>
 public class Elevator
 {
     public int MaxWeightAllowed;
@@ -52,5 +59,8 @@ public class Elevator
     {
         return (CurrentWeight > 0 && User.IsExecutive);
     }
+
+
+    
 }
 
